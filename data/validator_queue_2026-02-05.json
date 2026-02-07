@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-02-05T06:35:14.600Z",
+  "queueEntering": 46176,
+  "queueExiting": 4,
+  "validatorsTotal": 972904,
+  "enteringBalanceEth": "0.00",
+  "estWaitDays": 26,
+  "formatted": "Validator Queue: 46,176 waiting (~26 days)\nEntering: 46,176 validators (0.00 ETH)\nExiting: 4 validators"
+}
